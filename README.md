@@ -23,7 +23,7 @@
 </div>
 
 ---
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 ```python
 class Developer:
@@ -36,20 +36,12 @@ class Developer:
             "Algorithms & Data Structures",
             "Database Management",
             "Web Development",
-            "Problem Solving"
+            "Problem Solving",
         ]
 
     def say_hi(self):
         print("Thanks for dropping by! Let's build something cool together.")
 
-me = Developer()
-me.say_hi()
-
-            "Problem Solving"
-        ]
-
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something cool together.")
 
 me = Developer()
 me.say_hi()
